@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Priyanshu Sharma — Portfolio</title>
+  <link rel="stylesheet" href="ss.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="logo-text">Priyanshu <span>Portfolio</span></div>
+      </div>
+
+      <nav class="nav-desktop">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#hire-me">Hire Me</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="neon-toggle" aria-label="Toggle theme">
+          <span class="moon">🌙</span><span class="sun">☀️</span>
+        </button>
+
+        <button id="mobileMenuBtn" class="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#about" class="mobile-link">About</a>
+      <a href="#services" class="mobile-link">Services</a>
+      <a href="#projects" class="mobile-link">Projects</a>
+      <a href="#hire-me" class="mobile-link">Hire Me</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <div class="hero" id="home">
+      <div class="hero-inner">
+        <h1 class="hero-title">Hello, I'm <span>Priyanshu Sharma</span></h1>
+        <p class="hero-sub">Frontend Developer • Data Entry Specialist • Digital Marketer</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#hire-me">Hire Me</a>
+          <a class="btn outline" href="#projects">See Projects</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section class="section about reveal-strong" id="about">
+    <div class="about-grid">
+      <div class="avatar">
+        <img src="profile.jpg" alt="Priyanshu Sharma">
+      </div>
+      <div class="about-text">
+        <h2>About Me</h2>
+        <p>
+          I'm <strong>Priyanshu Sharma</strong>, a passionate web developer and data entry specialist from India.
+          I build modern, responsive websites and deliver accurate data work with fast turnaround.
+          I love clean UI, performance and delivering projects that help businesses grow.
+        </p>
+
+        <div class="about-actions">
+          <a class="btn primary" href="Priyanshu_CV.pdf" download>Download CV</a>
+          <a class="btn whatsapp" href="https://wa.me/919882371904" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services reveal-strong" id="services">
+    <h2>Services</h2>
+    <p class="section-sub">What I offer — high quality work with fast delivery.</p>
+
+    <div class="cards-grid">
+      <article class="card hover-zoom">
+        <h3>Web Development</h3>
+        <p>Responsive websites (HTML, CSS, JS). WordPress setup and customizations.</p>
+      </article>
+
+      <article class="card hover-zoom">
+        <h3>Data Entry</h3>
+        <p>Accurate Excel work, PDF → Excel/Word, product listing for e-commerce.</p>
+      </article>
+
+      <article class="card hover-zoom">
+        <h3>Digital Marketing</h3>
+        <p>SEO, social media posting, content creation and strategy for growth.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section projects reveal-strong" id="projects">
+    <h2>Projects</h2>
+    <p class="section-sub">Selected work — click to view (images are placeholders).</p>
+
+    <div class="projects-grid">
+      <div class="project-card hover-zoom" style="background-image:url('https://picsum.photos/600/400?seed=1')">
+        <div class="project-overlay">
+          <h4>Landing Page Design</h4>
+          <p>Fast-loading landing pages with conversion focus.</p>
+        </div>
+      </div>
+
+      <div class="project-card hover-zoom" style="background-image:url('https://picsum.photos/600/400?seed=2')">
+        <div class="project-overlay">
+          <h4>Business Website</h4>
+          <p>Small business websites with easy admin management.</p>
+        </div>
+      </div>
+
+      <div class="project-card hover-zoom" style="background-image:url('https://picsum.photos/600/400?seed=3')">
+        <div class="project-overlay">
+          <h4>Portfolio Website</h4>
+          <p>Personal portfolio sites to showcase your best work.</p>
+        </div>
+      </div>
+
+      <div class="project-card hover-zoom" style="background-image:url('https://picsum.photos/600/400?seed=4')">
+        <div class="project-overlay">
+          <h4>E-commerce UI</h4>
+          <p>Product listing, cart UI and landing pages for stores.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIRE ME (form sends to your email via FormSubmit) -->
+  <section class="section hire reveal-strong" id="hire-me">
+    <h2>Hire Me</h2>
+    <p class="section-sub">Tell me about your project — I will contact you quickly.</p>
+
+    <form class="hire-form" action="https://formsubmit.co/princesharma7319@gmail.com" method="POST">
+      <!-- FormSubmit recommended hidden inputs -->
+      <input type="hidden" name="_subject" value="New hire request from portfolio">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+      <div class="form-grid">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email" required>
+        <input type="text" name="phone" placeholder="Phone (optional)">
+        <textarea name="message" placeholder="Describe your project..." required></textarea>
+      </div>
+
+      <div style="margin-top:12px;">
+        <button class="btn primary" type="submit">Send Request</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact reveal-strong" id="contact">
+    <h2>Contact</h2>
+    <p>Email: <strong>princesharma7319@gmail.com</strong> · Phone: <strong>+91 9882371904</strong></p>
+  </section>
+
+  <footer class="site-footer">
+    <div>© 2025 Priyanshu Sharma. All rights reserved.</div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a class="fab-whatsapp" href="https://wa.me/919882371904" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><path d="M20.5 3.5A11 11 0 1 0 12 23a10.9 10.9 0 0 0 8.5-3.5L22 22l-1.5-3.5A11 11 0 0 0 20.5 3.5zM12 21a9 9 0 1 1 6.36-15.36L18 6l-1.5.5A9 9 0 0 1 12 21z"/></svg>
+  </a>
+
+  <!-- JS -->
+  <script>
+    /* THEME (neon glow toggle) */
+    const themeToggle = document.getElementById('themeToggle');
+    const body = document.body;
+    const saved = localStorage.getItem('theme');
+    if (saved === 'dark') body.classList.add('dark');
+    themeToggle.addEventListener('click', () => {
+      body.classList.toggle('dark');
+      const now = body.classList.contains('dark') ? 'dark' : 'light';
+      localStorage.setItem('theme', now);
+      // small pulse effect on toggle
+      themeToggle.classList.add('pulse'); setTimeout(()=>themeToggle.classList.remove('pulse'), 400);
+    });
+
+    /* MOBILE MENU (slide from top) */
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    mobileMenuBtn.addEventListener('click', () => {
+      const open = mobileMenu.classList.toggle('open');
+      mobileMenu.setAttribute('aria-hidden', !open);
+    });
+    document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => {
+      mobileMenu.classList.remove('open'); mobileMenu.setAttribute('aria-hidden', 'true');
+    }));
+
+    /* Strong scroll animations using IntersectionObserver */
+    const reveals = document.querySelectorAll('.reveal-strong');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          // unobserve to playback only once
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.25 });
+
+    reveals.forEach(r => obs.observe(r));
+
+    /* Hover-zoom effect is CSS-only */
+
+    /* Optional: small smooth scroll for in-page links */
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e){
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          window.scrollTo({ top: target.offsetTop - 60, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* FormSubmit: after redirect user returns to a thank-you page automatically — here we let FormSubmit handle it. */
+  </script>
+</body>
+</html>
